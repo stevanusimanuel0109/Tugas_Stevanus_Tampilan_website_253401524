@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hero Section - Bootstrap (Progress 70%)</title>
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+
+  .logo-text {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 1.75rem;
+    font-weight: bold;
+  }
+
+  .hero-section {
+    background: linear-gradient(135deg, #a3aad6 0%, #8890c4 100%);
+    padding-bottom: 4rem;
+  }
+
+  .hero-title {
+    font-size: 2.6rem;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  .hero-text {
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.85);
+    max-width: 360px;
+  }
+
+  .btn-purple {
+    background-color: #8b3ff0;
+    border-color: #8b3ff0;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+  }
+
+  .btn-purple:hover {
+    background-color: #7a2fe0;
+    border-color: #7a2fe0;
+    color: #fff;
+  }
+
+  /* TODO: bentuk kapsul untuk gambar belum dibuat, masih persegi biasa (rounded bawaan bootstrap) */
+  .hero-image {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* TODO: badge "hostinger.com" belum diposisikan melayang di atas gambar,
+     masih statis di bawah gambar. Styling warna & posisi belum final. */
+  .badge-wip {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Navbar: sudah selesai -->
+  <nav class="navbar navbar-expand-lg bg-white py-3 px-4 px-lg-5">
+    <div class="container-fluid px-0">
+      <a class="navbar-brand logo-text text-dark" href="#">JohnSite</a>
+      <div class="d-none d-lg-flex gap-4">
+        <a href="#" class="text-dark text-decoration-underline">Home</a>
+        <a href="#" class="text-dark text-decoration-none">Contact</a>
+        <a href="#" class="text-dark text-decoration-none">Portfolio</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section: struktur dasar sudah ada, detail styling belum final -->
+  <section class="hero-section px-4 px-lg-5 pt-5">
+    <div class="container-fluid px-0">
+      <div class="row align-items-center gy-4">
+
+        <!-- Kolom teks: sudah selesai -->
+        <div class="col-12 col-lg-6 text-white">
+          <h1 class="hero-title mb-4">Buat Website Instan dengan Mudah</h1>
+          <p class="hero-text mb-4">
+            Dapatkan website instan yang lengkap dengan hosting, domain gratis, dan email
+            profesional dengan harga yang terjangkau. Tingkatkan bisnis Anda dengan website
+            instan praktis bersama kami.
+          </p>
+          <button class="btn btn-purple px-4 py-2">Lihat Layanan</button>
+        </div>
+
+        <!-- Kolom gambar: masih dalam pengerjaan -->
+        <div class="col-12 col-lg-6 d-flex flex-column align-items-center align-items-lg-end gap-3">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
+            alt="Team working on laptops"
+            class="hero-image rounded-4 shadow"
+          >
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
